@@ -27,4 +27,4 @@ I earned my Master of Science in Computer Science from Northeastern University i
 
 ## Outside of work
 
-I enjoy mixed martial arts training at Lauzon MMA. I’m currently reading *Meditations* by Marcus Aurelius.
+I enjoy mixed martial arts training, BJJ, camping, fishing, hunting and being a dad.
