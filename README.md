@@ -20,7 +20,7 @@ Edit `content/index.md` and replace the sample project in `content/projects/`. E
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` runs formatting, Clippy, tests, and the release build before uploading `dist/`. On pushes to `main`, the official GitHub Pages actions deploy the tested artifact. In repository settings, configure Pages to use GitHub Actions. This uses GitHub Free hosting; it does not change repository visibility or publish anything from this local checkout.
+The workflow in `.github/workflows/pages.yml` runs formatting, Clippy, tests, and the release build before uploading `dist/`. On pushes to `main`, the official GitHub Pages actions deploy the tested artifact. In repository settings, configure Pages to use GitHub Actions and leave Custom domain blank unless you own a domain. This repository is configured for the project URL `/personal-site/`. This uses GitHub Free hosting; it does not change repository visibility or publish anything from this local checkout.
 
 ## Optional private preview
 
