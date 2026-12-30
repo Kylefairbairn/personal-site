@@ -144,7 +144,7 @@ fn parse_page(source: &str, path: &Path) -> Result<Page> {
             _ => {}
         }
     }
-    let required = |value: Option<String>, name: &str| {
+    let required = |value: Option<String>, name: &str| -> Result<String> {
         value.ok_or_else(|| {
             format!("{} is missing required metadata: {name}", path.display()).into()
         })
