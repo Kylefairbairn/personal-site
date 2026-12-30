@@ -49,7 +49,7 @@ fn build(root: &Path, output: &Path) -> Result<()> {
         .collect();
     projects.sort_by(|left, right| right.date.cmp(&left.date));
     let base_url = env::var("SITE_BASE_URL").unwrap_or_default();
-    let site_name = env::var("SITE_NAME").unwrap_or_else(|_| "Your Name".to_owned());
+    let site_name = env::var("SITE_NAME").unwrap_or_else(|_| "Kyle Fairbairn".to_owned());
     let site_role =
         env::var("SITE_ROLE").unwrap_or_else(|_| "Engineer and problem solver".to_owned());
     if output.exists() {

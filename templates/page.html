@@ -45,9 +45,16 @@
     </section>
     <section class="split-section section" id="skills" aria-labelledby="skills-title">
       <div class="section-heading"><p class="eyebrow">03 / Skills</p><h2 id="skills-title">Tools are only useful when they serve the outcome.</h2></div>
-      <div class="prose"><p>Replace this section with verified skills, methods, and technologies. Keep the list focused on the work you want to be hired to do.</p></div>
+      <div class="prose">
+        <ul>
+          <li><strong>Embedded systems:</strong> embedded-device boot flow, synchronization, communication systems, high-availability systems, and STM32 microcontrollers</li>
+          <li><strong>Software engineering:</strong> software integration, systems development, and engineering tooling</li>
+          <li><strong>DevOps and quality:</strong> testing, build and deployment workflows, and operational support</li>
+          <li><strong>Security systems:</strong> Type 1 and Type 2 encryptors</li>
+        </ul>
+      </div>
     </section>
-    <section class="contact section" id="contact" aria-labelledby="contact-title"><p class="eyebrow">04 / Contact</p><h2 id="contact-title">Have a difficult problem to work through?</h2><p><a class="button" href="mailto:hello@example.com">Start a conversation</a></p></section>
+    <section class="contact section" id="contact" aria-labelledby="contact-title"><p class="eyebrow">04 / Contact</p><h2 id="contact-title">Have a difficult problem to work through?</h2><p><a class="button" href="mailto:kyle.fairbairn@gmail.com">Start a conversation</a></p></section>
     {% else %}
     <article class="project-detail"><p class="eyebrow">{{ page.kind }}{% if !page.date.is_empty() %} / {{ page.date }}{% endif %}</p><h1>{{ page.title }}</h1><p class="lede">{{ page.description }}</p><div class="tag-list">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</div><div class="prose">{{ page.body|safe }}</div></article>
     {% endif %}
