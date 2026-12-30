@@ -1,0 +1,11 @@
+[package]
+name = "personal-site"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+askama = "0.12"
+pulldown-cmark = "0.12"
+
+[dev-dependencies]
+tempfile = "3"
